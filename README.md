@@ -6,3 +6,4 @@ Campus Helpdesk System is a simple platform where students and staff can report 
 - Submit a support ticket
 - Track ticket status
 - Admin dashboard to manage tickets
+- Email notifications for ticket updates
